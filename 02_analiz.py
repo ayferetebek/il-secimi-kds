@@ -1,8 +1,12 @@
 import os
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Works both with data/, results/, scripts/ folders and with all files in one folder
+_HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(_HERE) if os.path.basename(_HERE) == 'scripts' else _HERE
+DATA = os.path.join(ROOT, 'data') if os.path.isdir(os.path.join(ROOT, 'data')) else ROOT
+RES = os.path.join(ROOT, 'results') if os.path.isdir(os.path.join(ROOT, 'results')) else ROOT
 import pandas as pd, numpy as np, json
 from scipy.stats import spearmanr, kendalltau
-O=os.path.join(ROOT, 'results') + '/'
+O=RES + '/'
 m=pd.read_csv(O+'karar_matrisi_2024.csv')
 K=['issizlik','gsyh_tl','kira_yuku','hekim_100k','unimezun','kultur_1000']
 AD={'issizlik':'İşsizlik','gsyh_tl':'Kişi başı GSYH','kira_yuku':'Kira yükü','hekim_100k':'Hekim/100 bin','unimezun':'Üniv. mezunu','kultur_1000':'Kültür seyircisi'}

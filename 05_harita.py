@@ -1,6 +1,10 @@
 """Şekil 1: sınıflandırılmış koroplet harita (TR ve EN). Altlık: Natural Earth 10m admin-1 (react-turkey-map geoCities)."""
 import os
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Works both with data/, results/, scripts/ folders and with all files in one folder
+_HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(_HERE) if os.path.basename(_HERE) == 'scripts' else _HERE
+DATA = os.path.join(ROOT, 'data') if os.path.isdir(os.path.join(ROOT, 'data')) else ROOT
+RES = os.path.join(ROOT, 'results') if os.path.isdir(os.path.join(ROOT, 'results')) else ROOT
 
 import json, re, sys
 import numpy as np, pandas as pd
@@ -10,8 +14,8 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import PathPatch, Patch
 from matplotlib.path import Path
 
-O = os.path.join(ROOT, 'results') + '/'
-paths = json.load(open(os.path.join(ROOT, 'data', 'turkiye_il_paths.json')))
+O = RES + '/'
+paths = json.load(open(os.path.join(DATA, 'turkiye_il_paths.json')))
 res = pd.read_csv(O + 'topsis_sonuclar.csv')
 m = pd.read_csv(O + 'karar_matrisi_2024.csv')
 res['plate'] = m.kod  # placeholder, replaced below

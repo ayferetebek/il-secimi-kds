@@ -1,7 +1,11 @@
 import os
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Works both with data/, results/, scripts/ folders and with all files in one folder
+_HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(_HERE) if os.path.basename(_HERE) == 'scripts' else _HERE
+DATA = os.path.join(ROOT, 'data') if os.path.isdir(os.path.join(ROOT, 'data')) else ROOT
+RES = os.path.join(ROOT, 'results') if os.path.isdir(os.path.join(ROOT, 'results')) else ROOT
 import pandas as pd, numpy as np, unicodedata, re
-D=os.path.join(ROOT, 'data') + '/'
+D=DATA + '/'
 def norm(s):
     s=s.replace('İ','I').replace('ı','i')
     s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().upper()
@@ -45,7 +49,7 @@ m['hekim_100k']=m.hekim/m.nufus*1e5
 m['kultur_1000']=(m.sinema_seyirci.fillna(0)+m.tiyatro_seyirci.fillna(0))/m.nufus*1e3
 cols=['kod','il','nufus','issizlik_2024','gsyh_tl','kira_m2','kira_yuku','hekim_100k','unimezun','kultur_1000','net_goc','kira_imput','ihtiyat_2024']
 m=m[cols].rename(columns={'issizlik_2024':'issizlik'}).sort_values('il').reset_index(drop=True)
-m.to_csv(os.path.join(ROOT, 'results', 'karar_matrisi_2024.csv'),index=False)
+m.to_csv(os.path.join(RES, 'karar_matrisi_2024.csv'),index=False)
 print(m.isna().sum().to_dict()); print(len(m))
 print(m[m.kira_imput][['il','duzey2' if 'duzey2' in m else 'kod','kira_m2']].to_string())
 print(m.describe().T[['min','mean','max']].round(2).to_string())

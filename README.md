@@ -2,24 +2,26 @@
 
 Province Selection for New Graduates: A Profile-Based Decision Support Approach with CRITIC-Weighted TOPSIS
 
-This repository contains the data, code and results of the paper. Running the four scripts in order reproduces every number, table and figure in the paper from the raw official data.
+This repository contains the data, code and results of the paper. Running the four scripts in order from the main folder reproduces every number, table and figure in the paper from the raw official data.
 
 ## Contents
 
-| Folder | Content |
+All files are in the main folder. The scripts also work if the files are arranged in `data/`, `results/` and `scripts/` subfolders.
+
+| Type | Files |
 |---|---|
-| `data/` | Official source data: TurkStat Regional Statistics extracts (2023–2025), province-level unemployment rates (2022–2025), CBRT quarterly unit rents, and the province boundary paths used for the map |
-| `scripts/` | Analysis code |
-| `results/` | Decision matrix (81 × 6), TOPSIS results, sensitivity and Monte Carlo results, additional analyses and figures |
+| Source data | `tuik_biruni_2023_2025.csv`, `tuik_biruni_ek_2023_2025.csv` (TurkStat Regional Statistics extracts), `tuik_il_issizlik_2022_2025.csv` (province-level unemployment rates), `tcmb_birim_kira_ceyreklik.csv` (CBRT quarterly unit rents), `turkiye_il_paths.json` (province boundaries for the map) |
+| Code | `01_matris.py`, `02_analiz.py`, `04_ek_analiz.py`, `05_harita.py` |
+| Results | decision matrix, TOPSIS results, sensitivity and Monte Carlo results, additional analyses and figures (see below) |
 
 ## Reproducing the results
 
 ```bash
 pip install -r requirements.txt
-python scripts/01_matris.py      # builds results/karar_matrisi_2024.csv
-python scripts/02_analiz.py      # CRITIC, entropy, TOPSIS, profiles, sensitivity, Monte Carlo
-python scripts/04_ek_analiz.py   # raw-rent model, entropy diagnostics, migration comparison, rank-1 acceptability, Table A1
-python scripts/05_harita.py      # Figure 1 (TR and EN)
+python 01_matris.py      # builds karar_matrisi_2024.csv
+python 02_analiz.py      # CRITIC, entropy, TOPSIS, profiles, sensitivity, Monte Carlo
+python 04_ek_analiz.py   # raw-rent model, entropy diagnostics, migration comparison, rank-1 acceptability, Table A1
+python 05_harita.py      # Figure 1 (TR and EN)
 ```
 
 The Monte Carlo analysis uses 10,000 Dirichlet(α = 1) weight sets with the random seed fixed at 42.
