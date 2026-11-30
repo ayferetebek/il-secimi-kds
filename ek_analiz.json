@@ -1,0 +1,323 @@
+{
+ "ham_kira": {
+  "agirlik": {
+   "issizlik": 0.1659,
+   "gsyh_tl": 0.1396,
+   "kira_m2": 0.2774,
+   "hekim_100k": 0.1327,
+   "unimezun": 0.1266,
+   "kultur_1000": 0.1578
+  },
+  "rho": 0.819,
+  "top10_ortak": 5,
+  "top10_ham": [
+   "Ankara",
+   "Eskişehir",
+   "Erzurum",
+   "Bolu",
+   "Kayseri",
+   "Düzce",
+   "Elazığ",
+   "Denizli",
+   "Kocaeli",
+   "Uşak"
+  ],
+  "secili": {
+   "Ankara": {
+    "r_rb": 1,
+    "r_ham": 1
+   },
+   "Antalya": {
+    "r_rb": 4,
+    "r_ham": 26
+   },
+   "Bolu": {
+    "r_rb": 6,
+    "r_ham": 4
+   },
+   "Eskişehir": {
+    "r_rb": 2,
+    "r_ham": 2
+   },
+   "Kocaeli": {
+    "r_rb": 5,
+    "r_ham": 9
+   },
+   "Muğla": {
+    "r_rb": 46,
+    "r_ham": 81
+   },
+   "İstanbul": {
+    "r_rb": 3,
+    "r_ham": 75
+   },
+   "İzmir": {
+    "r_rb": 7,
+    "r_ham": 46
+   }
+  },
+  "corr_kira_m2_gsyh": 0.66,
+  "butce_ist": {
+   "rb": 26,
+   "ham": 80
+  },
+  "butce_rho": 0.563
+ },
+ "entropi": {
+  "cv": {
+   "issizlik": 0.301,
+   "gsyh_tl": 0.315,
+   "kira_yuku": 0.23,
+   "hekim_100k": 0.302,
+   "unimezun": 0.171,
+   "kultur_1000": 0.604
+  },
+  "skew_C6": 0.52,
+  "w_full": {
+   "issizlik": 0.121,
+   "gsyh_tl": 0.1261,
+   "kira_yuku": 0.0721,
+   "hekim_100k": 0.117,
+   "unimezun": 0.0395,
+   "kultur_1000": 0.5244
+  },
+  "w_hakkari_haric": {
+   "issizlik": 0.1186,
+   "gsyh_tl": 0.1314,
+   "kira_yuku": 0.0759,
+   "hekim_100k": 0.1202,
+   "unimezun": 0.0412,
+   "kultur_1000": 0.5126
+  },
+  "w_winsor_5": {
+   "issizlik": 0.1284,
+   "gsyh_tl": 0.1338,
+   "kira_yuku": 0.0766,
+   "hekim_100k": 0.1241,
+   "unimezun": 0.0419,
+   "kultur_1000": 0.4952
+  },
+  "w_winsor_10": {
+   "issizlik": 0.1349,
+   "gsyh_tl": 0.1406,
+   "kira_yuku": 0.0805,
+   "hekim_100k": 0.1305,
+   "unimezun": 0.0441,
+   "kultur_1000": 0.4694
+  },
+  "alt5": [
+   "Hakkari",
+   "Ağrı",
+   "Bilecik",
+   "Tunceli",
+   "Kars"
+  ],
+  "w_alt5_haric": {
+   "issizlik": 0.1258,
+   "gsyh_tl": 0.1402,
+   "kira_yuku": 0.0825,
+   "hekim_100k": 0.1316,
+   "unimezun": 0.0429,
+   "kultur_1000": 0.477
+  },
+  "kultur_alt5_deger": [
+   5.7,
+   45.0,
+   45.7,
+   61.3,
+   63.7
+  ]
+ },
+ "goc": {
+  "critic_tum": {
+   "rho": 0.487,
+   "p": 3.984667090728171e-06,
+   "n": 81
+  },
+  "critic_deprem_haric": {
+   "rho": 0.61,
+   "p": 2.064578276901298e-08,
+   "n": 70
+  },
+  "critic_deprem_mersin_haric": {
+   "rho": 0.611,
+   "p": 2.4678685881696514e-08,
+   "n": 69
+  },
+  "gsyh_tum": {
+   "rho": 0.573,
+   "p": 2.2428463115205103e-08,
+   "n": 81
+  },
+  "gsyh_deprem_haric": {
+   "rho": 0.666,
+   "p": 3.1816313100907065e-10,
+   "n": 70
+  },
+  "esit_tum": {
+   "rho": 0.545,
+   "p": 1.440706729915875e-07,
+   "n": 81
+  },
+  "esit_deprem_haric": {
+   "rho": 0.667,
+   "p": 3.002365714337968e-10,
+   "n": 70
+  },
+  "issizlik_tum": {
+   "rho": 0.082,
+   "p": 0.4651586747216512,
+   "n": 81
+  },
+  "kira_yuku_tum": {
+   "rho": -0.065,
+   "p": 0.5632078398895511,
+   "n": 81
+  },
+  "critic_vs_gsyh_rho": 0.828,
+  "profil_Kariyer odaklı": {
+   "rho": 0.476,
+   "p": 7.016066313567952e-06,
+   "n": 81
+  },
+  "profil_Bütçe odaklı": {
+   "rho": 0.247,
+   "p": 0.0259915806024659,
+   "n": 81
+  },
+  "profil_Yaşam kalitesi odaklı": {
+   "rho": 0.548,
+   "p": 1.201739814303971e-07,
+   "n": 81
+  },
+  "profil_Akademik-sosyal odaklı": {
+   "rho": 0.578,
+   "p": 1.571831377465376e-08,
+   "n": 81
+  },
+  "kismi_gsyh_kontrol": {
+   "rho": 0.072,
+   "p": 0.5253565154164106
+  }
+ },
+ "issizlik_ihtiyat": {
+  "iller": [
+   "Bingöl",
+   "Bitlis",
+   "Hakkari",
+   "Kars",
+   "Kilis",
+   "Muş",
+   "Şırnak"
+  ],
+  "rho": 0.9994,
+  "top10_ortak": 10,
+  "agirlik": {
+   "issizlik": 0.2066,
+   "gsyh_tl": 0.128,
+   "kira_yuku": 0.2141,
+   "hekim_100k": 0.1493,
+   "unimezun": 0.1244,
+   "kultur_1000": 0.1775
+  }
+ },
+ "mc": {
+  "alpha": 1,
+  "N": 10000,
+  "seed": 42,
+  "b1": [
+   [
+    "Ankara",
+    0.6343
+   ],
+   [
+    "Eskişehir",
+    0.1692
+   ],
+   [
+    "İstanbul",
+    0.0726
+   ],
+   [
+    "Antalya",
+    0.055
+   ],
+   [
+    "Tunceli",
+    0.027
+   ],
+   [
+    "Bolu",
+    0.0214
+   ],
+   [
+    "Kocaeli",
+    0.0091
+   ],
+   [
+    "Elazığ",
+    0.0051
+   ],
+   [
+    "Kastamonu",
+    0.0043
+   ],
+   [
+    "Erzurum",
+    0.0006
+   ],
+   [
+    "Tekirdağ",
+    0.0006
+   ],
+   [
+    "Burdur",
+    0.0003
+   ],
+   [
+    "Edirne",
+    0.0003
+   ],
+   [
+    "Kırklareli",
+    0.0001
+   ],
+   [
+    "Çankırı",
+    0.0001
+   ]
+  ],
+  "top3": [
+   [
+    "Ankara",
+    0.8788
+   ],
+   [
+    "İstanbul",
+    0.6903
+   ],
+   [
+    "Eskişehir",
+    0.4703
+   ],
+   [
+    "Kocaeli",
+    0.2604
+   ],
+   [
+    "Bolu",
+    0.2069
+   ],
+   [
+    "Antalya",
+    0.1206
+   ]
+  ]
+ },
+ "m2_olcek_ayni_sira": true,
+ "kira_yuku_55m2": {
+  "ort": 17.2,
+  "min": 10.1,
+  "max": 31.3
+ }
+}

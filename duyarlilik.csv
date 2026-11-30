@@ -1,0 +1,31 @@
+kriter,carpan,agirlik,spearman,ilk10_ortak,birinci
+İşsizlik,0.5,0.101,0.9789,8,Ankara
+İşsizlik,0.75,0.1515,0.9926,9,Ankara
+İşsizlik,1.25,0.2525,0.9899,9,Ankara
+İşsizlik,1.5,0.303,0.9623,8,Eskişehir
+İşsizlik,2.0,0.404,0.8445,4,Antalya
+Kişi başı GSYH,0.5,0.064,0.9976,9,Ankara
+Kişi başı GSYH,0.75,0.096,0.999,10,Ankara
+Kişi başı GSYH,1.25,0.16,0.9983,8,Ankara
+Kişi başı GSYH,1.5,0.192,0.9944,8,Ankara
+Kişi başı GSYH,2.0,0.256,0.9794,8,Ankara
+Kira yükü,0.5,0.1128,0.9772,10,Ankara
+Kira yükü,0.75,0.1692,0.9909,10,Ankara
+Kira yükü,1.25,0.282,0.9877,8,Ankara
+Kira yükü,1.5,0.3384,0.9528,7,Ankara
+Kira yükü,2.0,0.4512,0.8202,4,Ankara
+Hekim/100 bin,0.5,0.074,0.994,7,Eskişehir
+Hekim/100 bin,0.75,0.1111,0.9975,7,Ankara
+Hekim/100 bin,1.25,0.1851,0.9965,10,Ankara
+Hekim/100 bin,1.5,0.2221,0.9874,9,Ankara
+Hekim/100 bin,2.0,0.2962,0.9516,8,Ankara
+Üniv. mezunu,0.5,0.063,0.9993,10,Ankara
+Üniv. mezunu,0.75,0.0946,0.9997,10,Ankara
+Üniv. mezunu,1.25,0.1576,0.9994,9,Ankara
+Üniv. mezunu,1.5,0.1891,0.9975,8,Ankara
+Üniv. mezunu,2.0,0.2521,0.9895,8,Ankara
+Kültür seyircisi,0.5,0.0851,0.945,7,Ankara
+Kültür seyircisi,0.75,0.1277,0.9837,8,Ankara
+Kültür seyircisi,1.25,0.2128,0.9906,8,Ankara
+Kültür seyircisi,1.5,0.2553,0.9756,8,Eskişehir
+Kültür seyircisi,2.0,0.3404,0.9428,7,Eskişehir

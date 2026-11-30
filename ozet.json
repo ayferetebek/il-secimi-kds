@@ -1,0 +1,157 @@
+{
+ "critic": {
+  "issizlik": 0.202,
+  "gsyh_tl": 0.128,
+  "kira_yuku": 0.2256,
+  "hekim_100k": 0.1481,
+  "unimezun": 0.1261,
+  "kultur_1000": 0.1702
+ },
+ "entropi": {
+  "issizlik": 0.121,
+  "gsyh_tl": 0.1261,
+  "kira_yuku": 0.0721,
+  "hekim_100k": 0.117,
+  "unimezun": 0.0395,
+  "kultur_1000": 0.5244
+ },
+ "e": {
+  "issizlik": 0.9901,
+  "gsyh_tl": 0.9897,
+  "kira_yuku": 0.9941,
+  "hekim_100k": 0.9904,
+  "unimezun": 0.9968,
+  "kultur_1000": 0.957
+ },
+ "netgoc": {
+  "rho": 0.4871725383920506,
+  "p": 3.984667090728171e-06
+ },
+ "imput_haric": {
+  "rho": 0.9981340244353942,
+  "top10_ayni": 10
+ },
+ "senaryo_spearman": {
+  "Dengeli (CRITIC)": {
+   "Dengeli (CRITIC)": 1.0,
+   "Entropi": 0.887,
+   "Eşit ağırlık": 0.988,
+   "Kariyer odaklı": 0.859,
+   "Bütçe odaklı": 0.835,
+   "Yaşam kalitesi odaklı": 0.959,
+   "Akademik-sosyal odaklı": 0.958
+  },
+  "Entropi": {
+   "Dengeli (CRITIC)": 0.887,
+   "Entropi": 1.0,
+   "Eşit ağırlık": 0.914,
+   "Kariyer odaklı": 0.673,
+   "Bütçe odaklı": 0.56,
+   "Yaşam kalitesi odaklı": 0.962,
+   "Akademik-sosyal odaklı": 0.97
+  },
+  "Eşit ağırlık": {
+   "Dengeli (CRITIC)": 0.988,
+   "Entropi": 0.914,
+   "Eşit ağırlık": 1.0,
+   "Kariyer odaklı": 0.849,
+   "Bütçe odaklı": 0.775,
+   "Yaşam kalitesi odaklı": 0.978,
+   "Akademik-sosyal odaklı": 0.978
+  },
+  "Kariyer odaklı": {
+   "Dengeli (CRITIC)": 0.859,
+   "Entropi": 0.673,
+   "Eşit ağırlık": 0.849,
+   "Kariyer odaklı": 1.0,
+   "Bütçe odaklı": 0.802,
+   "Yaşam kalitesi odaklı": 0.767,
+   "Akademik-sosyal odaklı": 0.786
+  },
+  "Bütçe odaklı": {
+   "Dengeli (CRITIC)": 0.835,
+   "Entropi": 0.56,
+   "Eşit ağırlık": 0.775,
+   "Kariyer odaklı": 0.802,
+   "Bütçe odaklı": 1.0,
+   "Yaşam kalitesi odaklı": 0.684,
+   "Akademik-sosyal odaklı": 0.686
+  },
+  "Yaşam kalitesi odaklı": {
+   "Dengeli (CRITIC)": 0.959,
+   "Entropi": 0.962,
+   "Eşit ağırlık": 0.978,
+   "Kariyer odaklı": 0.767,
+   "Bütçe odaklı": 0.684,
+   "Yaşam kalitesi odaklı": 1.0,
+   "Akademik-sosyal odaklı": 0.987
+  },
+  "Akademik-sosyal odaklı": {
+   "Dengeli (CRITIC)": 0.958,
+   "Entropi": 0.97,
+   "Eşit ağırlık": 0.978,
+   "Kariyer odaklı": 0.786,
+   "Bütçe odaklı": 0.686,
+   "Yaşam kalitesi odaklı": 0.987,
+   "Akademik-sosyal odaklı": 1.0
+  }
+ },
+ "S": {
+  "Dengeli (CRITIC)": [
+   0.202,
+   0.128,
+   0.2256,
+   0.1481,
+   0.1261,
+   0.1702
+  ],
+  "Entropi": [
+   0.121,
+   0.1261,
+   0.0721,
+   0.117,
+   0.0395,
+   0.5244
+  ],
+  "Eşit ağırlık": [
+   0.1667,
+   0.1667,
+   0.1667,
+   0.1667,
+   0.1667,
+   0.1667
+  ],
+  "Kariyer odaklı": [
+   0.35,
+   0.25,
+   0.1,
+   0.05,
+   0.15,
+   0.1
+  ],
+  "Bütçe odaklı": [
+   0.25,
+   0.1,
+   0.4,
+   0.1,
+   0.05,
+   0.1
+  ],
+  "Yaşam kalitesi odaklı": [
+   0.15,
+   0.1,
+   0.15,
+   0.25,
+   0.1,
+   0.25
+  ],
+  "Akademik-sosyal odaklı": [
+   0.15,
+   0.1,
+   0.15,
+   0.05,
+   0.3,
+   0.25
+  ]
+ }
+}
